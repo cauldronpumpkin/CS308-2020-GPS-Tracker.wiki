@@ -1,8 +1,8 @@
-## Design Document
-This document gives details regarding the design of the application
+## Design Overview
+This software is written in Python with the help of many libraries such as Tkinter, matplotlib, numpy, gpxpy, geopy, etc. The GUI is fairly simple and easy to use for the general public.
 
-## Environment
-The implementation is done in Python with additional packages used ie. matplotlib, tkinter, gpxpy, geopy.
+## Intended Audience
+This document is intended for developers, software designers for further up-gradation and editions to the software.
 
 ## Design
 <b>Select Folder</b>: A folder containing GPX files is to be selected which is then processed to generate meaningful data.
